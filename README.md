@@ -14,15 +14,25 @@ Software verification is essential for ensuring the correctness, safety, and rel
 
 We would like to investigate whether language-integrated verification techniques can be adapted or implemented for other programming languages. Our main objectives will be:
 
-Research: Explore existing language-integrated verification approaches and understand how they work.
+Research: 
 
-Language Compatibility: Investigate the challenges of integrating verification capabilities into different programming languages.
+Explore existing language-integrated verification approaches and understand how they work.
 
-Implementation: Develop a small prototype of a language-integrated verifier for a selected programming language.
+Language Compatibility: 
 
-Testing: Evaluate the prototype using example programs to check whether it can identify incorrect behavior and verify desired properties.
+Investigate the challenges of integrating verification capabilities into different programming languages.
 
-Comparison: Analyze the advantages, limitations, and challenges of integrating verifiers into different languages.
+Implementation: 
+
+Develop a small prototype of a language-integrated verifier for a selected programming language.
+
+Testing: 
+
+Evaluate the prototype using example programs to check whether it can identify incorrect behavior and verify desired properties.
+
+Comparison: 
+
+Analyze the advantages, limitations, and challenges of integrating verifiers into different languages.
 
 Expected Outcome:
 
